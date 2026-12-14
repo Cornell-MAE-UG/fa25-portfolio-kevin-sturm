@@ -3,7 +3,7 @@ layout: project
 title: Blade Design
 description: Designgin a wind turbine blade to maximize power.
 technologies: Fusion360, LabVIEW
-image: /assets/images/737MAX.webp
+image: /assets/images/blade_CAD.png
 ---
 
 As part of a three-person team, I worked to design and experimentally validate a three-bladed rotor for a small horizontal-axis wind turbine. Our objective was to maximize average power generation across a specified wind speed distribution while satisfying dimensional, rotational speed, torque, and material strength constraints. This project integrated aerodynamic modeling, computer-aided design, additive manufacturing, and experimental testing.

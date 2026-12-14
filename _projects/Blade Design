@@ -13,14 +13,14 @@ image: /assets/images/blade_CAD.png
 <p>I was responsible for translating these aerodynamic calculations into a manufacturable CAD model using Autodesk Fusion. I individually scaled, rotated, and positioned 20 airfoil cross-sections along a common quarter-chord axis before lofting them together to create the final blade geometry. This process produced a continuously tapered and twisted blade, which was subsequently 3D printed for experimental testing.</p>
 
 </p>
-    <img src="{{ "/assets/images/blade_design" | relative_url }}"
+    <img src="{{ "/assets/images/blade_design.png" | relative_url }}"
          alt= "Basic Dimensions of Model"
          style= "width: 500px;" >
 </p>
 
 </p>
-    <img src="{{ "/assets/images/blade_CAD" | relative_url }}"
-         alt= "Basic Dimensions of Model"
+    <img src="{{ "/assets/images/blade_CAD.png" | relative_url }}"
+         alt= "Image of Model"
          style= "width: 500px;" >
 </p>
 

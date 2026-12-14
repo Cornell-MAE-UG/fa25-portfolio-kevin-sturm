@@ -1,9 +1,15 @@
 ---
 layout: project
-title: Engineers & Society
-description: Discussing the implications of engineering projects on our society.
-technologies: [N/A]
+title: Blade Design
+description: Designgin a wind turbine blade to maximize power.
+technologies: Fusion360, LabVIEW
 image: /assets/images/737MAX.webp
 ---
 
-Across three engineering ethics activities, we studied the Boeing 737 MAX case to understand how design decisions, business pressures, and regulatory oversight shaped the risks pilots and passengers faced. We began by connecting specific decisions to the ASME Code of Ethics. We questioned whether reducing pilot training was justified to make the aircraft more marketable, what information Boeing had a duty to disclose about its flight control system (MCAS), and when engineers should challenge management even if doing so could put their jobs at risk. We then organized evidence from the case into technical, individual, and organizational facts to trace how a concern identified by engineers could still go unresolved during certification. Finally, we compared what “safe” might mean to Boeing, FAA regulators, and the families of crash victims. That exercise changed how I evaluate a claim of safety. I learned to ask what evidence supports it, whose definition of acceptable risk guided the decision, and who would face the consequences if that judgment proved wrong.
+As part of a three-person team, I worked to design and experimentally validate a three-bladed rotor for a small horizontal-axis wind turbine. Our objective was to maximize average power generation across a specified wind speed distribution while satisfying dimensional, rotational speed, torque, and material strength constraints. This project integrated aerodynamic modeling, computer-aided design, additive manufacturing, and experimental testing.
+
+Our team developed a Blade Element Momentum (BEM) model to evaluate 140 potential rotor configurations, ultimately selecting a NACA 4412 airfoil with a design tip speed ratio of 6 and an operating speed of 1,600 RPM. Using Betz-optimum blade geometry, we calculated the chord length and pitch angle at 20 radial positions along the blade to account for variations in relative airflow from root to tip.
+
+I was responsible for translating these aerodynamic calculations into a manufacturable CAD model using Autodesk Fusion. I individually scaled, rotated, and positioned 20 airfoil cross-sections along a common quarter-chord axis before lofting them together to create the final blade geometry. This process produced a continuously tapered and twisted blade, which was subsequently 3D printed for experimental testing.
+
+We tested the manufactured blades in a wind tunnel at three wind speeds ranging from 3.19 to 4.03 m/s, measuring rotational speed and braking torque to characterize power output and aerodynamic efficiency. While the rotor satisfied all geometric and structural constraints, its maximum measured power output was 0.225 W compared to a predicted 1.52 W at the highest tested wind speed. Through sensitivity analysis and comparison with a reference rotor, we identified premature aerodynamic stall at low Reynolds numbers as a likely contributor to this discrepancy. These findings informed recommendations for future design iterations and highlighted the importance of experimentally validating aerodynamic modeling assumptions.

@@ -12,4 +12,16 @@ image: /assets/images/blade_CAD.png
 
 <p>I was responsible for translating these aerodynamic calculations into a manufacturable CAD model using Autodesk Fusion. I individually scaled, rotated, and positioned 20 airfoil cross-sections along a common quarter-chord axis before lofting them together to create the final blade geometry. This process produced a continuously tapered and twisted blade, which was subsequently 3D printed for experimental testing.</p>
 
+</p>
+    <img src="{{ "/assets/images/blade_design" | relative_url }}"
+         alt= "Basic Dimensions of Model"
+         style= "width: 500px;" >
+</p>
+
+</p>
+    <img src="{{ "/assets/images/blade_CAD" | relative_url }}"
+         alt= "Basic Dimensions of Model"
+         style= "width: 500px;" >
+</p>
+
 <p>We tested the manufactured blades in a wind tunnel at three wind speeds ranging from 3.19 to 4.03 m/s, measuring rotational speed and braking torque to characterize power output and aerodynamic efficiency. While the rotor satisfied all geometric and structural constraints, its maximum measured power output was 0.225 W compared to a predicted 1.52 W at the highest tested wind speed. Through sensitivity analysis and comparison with a reference rotor, we identified premature aerodynamic stall at low Reynolds numbers as a likely contributor to this discrepancy. These findings informed recommendations for future design iterations and highlighted the importance of experimentally validating aerodynamic modeling assumptions.</p>
